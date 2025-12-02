@@ -1,0 +1,125 @@
+overlay: 1.0.0
+info:
+  title: Go naming fixes
+  version: 1.0.0
+actions:
+  - target: $.components.schemas.Command1
+    update:
+      x-go-name: CommandOne
+  - target: $.components.schemas.AssignCommand1
+    update:
+      x-go-name: AssignCommandOne
+  - target: $.components.schemas.UnassignCommand1
+    update:
+      x-go-name: UnassignCommandOne
+  - target: $.components.schemas.CanActAs1
+    update:
+      x-go-name: CanActAsOne
+  - target: $.components.schemas.CanExecuteAs1
+    update:
+      x-go-name: CanExecuteAsOne
+  - target: $.components.schemas.CanExecuteAsAnyParty1
+    update:
+      x-go-name: CanExecuteAsAnyPartyOne
+  - target: $.components.schemas.CanReadAs1
+    update:
+      x-go-name: CanReadAsOne
+  - target: $.components.schemas.CanReadAsAnyParty1
+    update:
+      x-go-name: CanReadAsAnyPartyOne
+  - target: $.components.schemas.Completion1
+    update:
+      x-go-name: CompletionOne
+  - target: $.components.schemas.DeduplicationDuration1
+    update:
+      x-go-name: DeduplicationDurationOne
+  - target: $.components.schemas.DeduplicationDuration2
+    update:
+      x-go-name: DeduplicationDurationTwo
+  - target: $.components.schemas.DeduplicationOffset1
+    update:
+      x-go-name: DeduplicationOffsetOne
+  - target: $.components.schemas.DeduplicationOffset2
+    update:
+      x-go-name: DeduplicationOffsetTwo
+  - target: $.components.schemas.DeduplicationPeriod1
+    update:
+      x-go-name: DeduplicationPeriodOne
+  - target: $.components.schemas.DeduplicationPeriod2
+    update:
+      x-go-name: DeduplicationPeriodTwo
+  - target: $.components.schemas.Empty1
+    update:
+      x-go-name: EmptyOne
+  - target: $.components.schemas.Empty2
+    update:
+      x-go-name: EmptyTwo
+  - target: $.components.schemas.Empty3
+    update:
+      x-go-name: EmptyThree
+  - target: $.components.schemas.Empty4
+    update:
+      x-go-name: EmptyFour
+  - target: $.components.schemas.Empty5
+    update:
+      x-go-name: EmptyFive
+  - target: $.components.schemas.Empty6
+    update:
+      x-go-name: EmptySix
+  - target: $.components.schemas.Empty7
+    update:
+      x-go-name: EmptySeven
+  - target: $.components.schemas.Empty8
+    update:
+      x-go-name: EmptyEight
+  - target: $.components.schemas.Empty9
+    update:
+      x-go-name: EmptyNine
+  - target: $.components.schemas.Empty10
+    update:
+      x-go-name: EmptyTen
+  - target: $.components.schemas.InterfaceFilter1
+    update:
+      x-go-name: InterfaceFilterOne
+  - target: $.components.schemas.TemplateFilter1
+    update:
+      x-go-name: TemplateFilterOne
+  - target: $.components.schemas.WildcardFilter1
+    update:
+      x-go-name: WildcardFilterOne
+  - target: $.components.schemas.OffsetCheckpoint1
+    update:
+      x-go-name: OffsetCheckpointOne
+  - target: $.components.schemas.OffsetCheckpoint2
+    update:
+      x-go-name: OffsetCheckpointTwo
+  - target: $.components.schemas.OffsetCheckpoint3
+    update:
+      x-go-name: OffsetCheckpointThree
+  - target: $.components.schemas.IdentityProviderAdmin1
+    update:
+      x-go-name: IdentityProviderAdminOne
+  - target: $.components.schemas.ParticipantAdmin1
+    update:
+      x-go-name: ParticipantAdminOne
+  - target: $.components.schemas.ParticipantAuthorizationAdded1
+    update:
+      x-go-name: ParticipantAuthorizationAddedOne
+  - target: $.components.schemas.ParticipantAuthorizationChanged1
+    update:
+      x-go-name: ParticipantAuthorizationChangedOne
+  - target: $.components.schemas.ParticipantAuthorizationRevoked1
+    update:
+      x-go-name: ParticipantAuthorizationRevokedOne
+  - target: $.components.schemas.Reassignment1
+    update:
+      x-go-name: ReassignmentOne
+  - target: $.components.schemas.Vet1
+    update:
+      x-go-name: VetOne
+  - target: $.components.schemas.Unvet1
+    update:
+      x-go-name: UnvetOne
+  - target: $.components.schemas.Update1
+    update:
+      x-go-name: UpdateOne

@@ -1,0 +1,7 @@
+package: splitwell_internal
+output: pkg/splitwell_internal/client.gen.go
+generate:
+  client: true
+  models: true
+output-options:
+  response-type-suffix: Result
